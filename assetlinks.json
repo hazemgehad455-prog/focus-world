@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.hazemgehad.focusworld",
-        "sha256_cert_fingerprints": ["9E:07:19:B8:BE:1D:09:7B:F1:32:92:3C:18:06:9C:5F:10:2C:F6:61:3D:8C:A1:59:0C:6D:6D:1C:96:63:98:A8"]
-      }
-    }]
